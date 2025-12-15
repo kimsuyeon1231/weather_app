@@ -4,8 +4,175 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>날씨앱</title>
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/index.css">
+    <!--프리텐다드(v1.3.9) 웹글꼴 연결주소-->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+    <script src="./script/weather.js" defer></script>
 </head>
 <body>
-    
+    <header>
+        <div class="wrap">
+            <p class="location">나의 위치</p>
+            <h1 class="city">인천광역시</h1>
+            <h2 class="main_temperature">0°</h2>
+            <p class="status">대체로 흐림</p>
+            <div class="higth_lowest_temperature">
+                <p class="higth_temperature">최고: 6°</p>
+                <p class="lowest_temperature">최저: -3°</p>
+            </div>
+            <p class="status_info">
+                오전 10시쯤 부분적으로 흐린 상태가 예상됩니다.<br>
+                돌풍의 풍속은 최대 4m/s입니다.
+            </p>
+        </div>
+    </header>
+    <main>
+        <div class="container1">
+            <div class="content">
+                <p class="time_hour">지금</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+            <div class="content">
+                <p class="time_hour">오전 10시</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+            <div class="content">
+                <p class="time_hour">오전 11시</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+            <div class="content">
+                <p class="time_hour">오후 1시</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+            <div class="content">
+                <p class="time_hour">오후 2시</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+            <div class="content">
+                <p class="time_hour">오후 3시</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+            <div class="content">
+                <p class="time_hour">오후 4시</p>
+                <span class="weather_icon"><img src="./images/clear_day.png" alt=""></span>
+                <p class="hour_temperature">1°</p>    
+            </div>
+        </div>
+        <div class="container2">
+            <div class="title">
+                <span class="calendar"><img src="./images/calendar.png" alt=""></span>
+                <h2>10일간의 일기예보</h2>
+            </div>
+            <div class="day_weather">
+                <div class="inner">
+                    <p class=day>오늘</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>화</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>수</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>목</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>금</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>토</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>일</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>월</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>화</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+                <div class="inner">
+                    <p class=day>수</p>
+                    <span class="weather_icon"><img src="./images/cloud.png" alt=""></span>
+                    <div class="low">-3°</div>
+                        <div class="gauge">
+                            <span class="gauge1"></span>
+                            <span class="gauge2"></span>
+                        </div>
+                    <div class="hight">6°</div>
+                </div>
+            </div>
+        </div>
+    </main>
 </body>
 </html>

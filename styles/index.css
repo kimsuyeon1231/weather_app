@@ -1,0 +1,22 @@
+body {max-width: 440px; background-image: url(../images/bg.jpg); background-position: center; background-size: cover; background-repeat: no-repeat;}
+body header .wrap {margin: 100px auto; text-align: center; margin-bottom: 5px;}
+body header .wrap .location {font-size: 0.813rem; margin-bottom: 5px;}
+body header .wrap .city {font-size: 1.563rem; font-weight: 500; margin-bottom: 5px;}
+body header .wrap .main_temperature {font-size: 1.563rem; font-weight: 500; margin-bottom: 5px;}
+body header .wrap .status , body header .higth_lowest_temperature  {font-weight: 500;margin-bottom: 5px;}
+body header .wrap .higth_lowest_temperature {display: flex;justify-content: center; gap: 10px; margin-bottom: 20px;}
+body header .wrap .status_info {margin-bottom: 60px; line-height: 1.5;}
+
+body main .container1 {display: flex; gap: 20px; width: 405px; overflow: hidden; margin: 10px 18px; background: rgba(255, 255, 255, 0.15); padding: 10px; border-radius: 10px;}
+body main .container1 .content {display: flex; flex-flow: column; gap: 15px; align-items: center;}
+body main .container1 .time_hour {font-size: 0.813rem; width: 51px; text-align: center;}
+body main .container1 .weather_icon {width: 30px; display: inline;}
+body main .container1 .weather_icon img {width: 100%;}
+
+body main .container2 {width: 405px; margin: 0 18px;  background: rgba(255, 255, 255, 0.15); padding: 10px; border-radius: 10px;}
+body main .container2 .title {display: flex; gap: 3px; padding: 10px; align-items: center; border-bottom: 1px solid rgba(255, 255, 255, 0.15);}
+body main .container2 .title h2 {font-size: 0.813rem;}
+body main .container2 .day_weather .inner {display: flex; justify-content: space-between; align-items: center; padding: 10px;}
+body main .container2 .day_weather .inner .gauge {display: flex; gap: 0px;}
+body main .container2 .day_weather .inner .gauge .gauge1 {height: 5px; background-color: #4489E4; width: 50px; border-radius: 5px;}
+body main .container2 .day_weather .inner .gauge .gauge2 {height: 5px; background-color: rgba(255, 255, 255, 0.3); width: 50px; border-radius: 5px;}
